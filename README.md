@@ -17,3 +17,7 @@
 
 
 ![Typing](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Welcome+to+my+GitHub;Web+Developer;Always+Learning)
+
+
+![JS](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
